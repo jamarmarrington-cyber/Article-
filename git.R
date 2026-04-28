@@ -1,6 +1,6 @@
 usethis::use_git_config(
-  user.name = "ccbcanpstudent",
-  user.email = "ccbcanpstudent@gmail.com",
+  user.name = "Jamar Arrington",
+  user.email = "jamarmarrington@gmail.com",
 )
 
 usethis::create_github_token()
